@@ -111,7 +111,7 @@ Requiere un procesamiento adecuado de los textos.
 La efectividad depende de la calidad de los datos y las etiquetas.
 
 
-#Librerías utilizadas:
+## Librerías utilizadas:
 - `pandas`
 - `numpy`
 - `scikit-learn`
