@@ -109,7 +109,8 @@ Identifica patrones basados en características textuales.
 ## Limitaciones
 Requiere un procesamiento adecuado de los textos.
 La efectividad depende de la calidad de los datos y las etiquetas.
-Requisitos
+
+
 #Librerías utilizadas:
 - `pandas`
 - `numpy`
